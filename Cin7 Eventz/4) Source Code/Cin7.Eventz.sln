@@ -1,0 +1,286 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Business", "Business", "{A3246BD4-9C58-4402-A916-C3436B19BB99}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{E4BA2DD7-65BB-404A-907E-F6782792150C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{81E0890D-A3E2-4B19-9964-5A573DE1DD96}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Web", "Web", "{B59E9753-94D7-4CA9-8A7C-1D3DC858CFA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Eventz.Data", "Cin7.Eventz.Data\Cin7.Eventz.Data.csproj", "{FC546942-0480-4F83-B479-489317111E4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Eventz.Business", "Cin7.Eventz.Business\Cin7.Eventz.Business.csproj", "{B7A0D5FC-25D8-48EC-80BE-65B96A4ADD38}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Database", "Database", "{9B793734-4DD2-43DE-9D5F-0636B229E609}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "Cin7.Eventz.Database", "Cin7.Eventz.Database\Cin7.Eventz.Database.sqlproj", "{A9739E25-C884-41FA-96D8-8B22A7AEFA5B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{BCC9D5DA-B2EE-4D7A-8402-72AD991CAAA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Eventz.Tests.Console", "Cin7.Eventz.Tests.Console\Cin7.Eventz.Tests.Console.csproj", "{F6581CB0-283C-4CA9-84B1-4A1976469824}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Data", "Cin7.Data\Cin7.Data.csproj", "{459D839A-FECC-4CF9-8FA4-F72D208F2A09}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "_BaseFX", "_BaseFX", "{05121D19-900C-4B80-AC82-E06599AE427A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.API", "Cin7.API\Cin7.API.csproj", "{36CC54D0-C362-4F8E-B2D0-D87ACF1153D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Core", "Cin7.Core\Cin7.Core.csproj", "{6644B350-C05C-4807-93DE-FB94753B19A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Tests.Data", "Cin7.Tests.Data\Cin7.Tests.Data.csproj", "{FE4B0B20-6971-45B8-8D0D-1AA81223E4A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.HTTP", "Cin7.Http\Cin7.HTTP.csproj", "{2893FEB3-F8F2-4E0B-B1F2-CD6DC8D3C83D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Tests.API", "Cin7.Tests.API\Cin7.Tests.API.csproj", "{D94B983E-A2A4-4B9A-B6E4-24DE755813FA}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Cin7.Eventz.Web", "http://localhost:88/Cin7.Eventz.Web", "{E235140E-BABD-4D36-BDF3-31EB8D188689}"
+	ProjectSection(WebsiteProperties) = preProject
+		SccProjectName = "SAK"
+		SccAuxPath = "SAK"
+		SccLocalPath = "SAK"
+		SccProvider = "SAK"
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8.1"
+		ProjectReferences = "{b7a0d5fc-25d8-48ec-80be-65b96a4add38}|Cin7.Eventz.Business.dll;{6644B350-C05C-4807-93DE-FB94753B19A5}|Cin7.Core.dll;{459D839A-FECC-4CF9-8FA4-F72D208F2A09}|Cin7.Data.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/Cin7.Eventz.Web"
+		Debug.AspNetCompiler.PhysicalPath = "Cin7.Eventz.Web\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\Cin7.Eventz.Web\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/Cin7.Eventz.Web"
+		Release.AspNetCompiler.PhysicalPath = "Cin7.Eventz.Web\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\Cin7.Eventz.Web\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "Cin7.Eventz.Web\"
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "HTTP.Tests", "HTTP.Tests", "{C4DBF0C8-A910-46DE-B448-2A40480463EB}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Cin7.HTTP.Tests.API", "http://localhost:88/Cin7.HTTP.Tests.API", "{D586C17D-3491-4D1D-ABC7-5594E1EAD28F}"
+	ProjectSection(WebsiteProperties) = preProject
+		SccProjectName = "SAK"
+		SccAuxPath = "SAK"
+		SccLocalPath = "SAK"
+		SccProvider = "SAK"
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/Cin7.HTTP.Tests.API"
+		Debug.AspNetCompiler.PhysicalPath = "Cin7.HTTP.Tests.API\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\Cin7.HTTP.Tests.API\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/Cin7.HTTP.Tests.API"
+		Release.AspNetCompiler.PhysicalPath = "Cin7.HTTP.Tests.API\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\Cin7.HTTP.Tests.API\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "Cin7.HTTP.Tests.API\"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Cin7.Eventz.Api", "http://localhost:88/Cin7.Eventz.Api", "{441420FC-6E4C-4AE8-8FF3-05736A782741}"
+	ProjectSection(WebsiteProperties) = preProject
+		SccProjectName = "SAK"
+		SccAuxPath = "SAK"
+		SccLocalPath = "SAK"
+		SccProvider = "SAK"
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8.1"
+		ProjectReferences = "{36cc54d0-c362-4f8e-b2d0-d87acf1153d9}|Cin7.API.dll;{b7a0d5fc-25d8-48ec-80be-65b96a4add38}|Cin7.Eventz.Business.dll;{6644B350-C05C-4807-93DE-FB94753B19A5}|Cin7.Core.dll;{459D839A-FECC-4CF9-8FA4-F72D208F2A09}|Cin7.Data.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/Cin7.Eventz.API"
+		Debug.AspNetCompiler.PhysicalPath = "Cin7.Eventz.API\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\Cin7.Eventz.API\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/Cin7.Eventz.API"
+		Release.AspNetCompiler.PhysicalPath = "Cin7.Eventz.API\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\Cin7.Eventz.API\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "Cin7.Eventz.API\"
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.HTTP.Tests.Unit", "Cin7.HTTP.Tests.Unit\Cin7.HTTP.Tests.Unit.csproj", "{E847691D-3346-49CB-956B-1B1117851A73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cin7.Eventz.Tests.API", "Cin7.Eventz.Tests.API\Cin7.Eventz.Tests.API.csproj", "{17691DC3-DF72-4779-A7DA-E857E90B5FBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC546942-0480-4F83-B479-489317111E4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC546942-0480-4F83-B479-489317111E4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC546942-0480-4F83-B479-489317111E4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7A0D5FC-25D8-48EC-80BE-65B96A4ADD38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7A0D5FC-25D8-48EC-80BE-65B96A4ADD38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7A0D5FC-25D8-48EC-80BE-65B96A4ADD38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7A0D5FC-25D8-48EC-80BE-65B96A4ADD38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9739E25-C884-41FA-96D8-8B22A7AEFA5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9739E25-C884-41FA-96D8-8B22A7AEFA5B}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A9739E25-C884-41FA-96D8-8B22A7AEFA5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9739E25-C884-41FA-96D8-8B22A7AEFA5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9739E25-C884-41FA-96D8-8B22A7AEFA5B}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{F6581CB0-283C-4CA9-84B1-4A1976469824}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6581CB0-283C-4CA9-84B1-4A1976469824}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6581CB0-283C-4CA9-84B1-4A1976469824}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6581CB0-283C-4CA9-84B1-4A1976469824}.Release|Any CPU.Build.0 = Release|Any CPU
+		{459D839A-FECC-4CF9-8FA4-F72D208F2A09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{459D839A-FECC-4CF9-8FA4-F72D208F2A09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{459D839A-FECC-4CF9-8FA4-F72D208F2A09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{459D839A-FECC-4CF9-8FA4-F72D208F2A09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36CC54D0-C362-4F8E-B2D0-D87ACF1153D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36CC54D0-C362-4F8E-B2D0-D87ACF1153D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36CC54D0-C362-4F8E-B2D0-D87ACF1153D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36CC54D0-C362-4F8E-B2D0-D87ACF1153D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6644B350-C05C-4807-93DE-FB94753B19A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6644B350-C05C-4807-93DE-FB94753B19A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6644B350-C05C-4807-93DE-FB94753B19A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6644B350-C05C-4807-93DE-FB94753B19A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE4B0B20-6971-45B8-8D0D-1AA81223E4A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE4B0B20-6971-45B8-8D0D-1AA81223E4A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE4B0B20-6971-45B8-8D0D-1AA81223E4A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE4B0B20-6971-45B8-8D0D-1AA81223E4A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2893FEB3-F8F2-4E0B-B1F2-CD6DC8D3C83D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2893FEB3-F8F2-4E0B-B1F2-CD6DC8D3C83D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2893FEB3-F8F2-4E0B-B1F2-CD6DC8D3C83D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2893FEB3-F8F2-4E0B-B1F2-CD6DC8D3C83D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D94B983E-A2A4-4B9A-B6E4-24DE755813FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D94B983E-A2A4-4B9A-B6E4-24DE755813FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D94B983E-A2A4-4B9A-B6E4-24DE755813FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D94B983E-A2A4-4B9A-B6E4-24DE755813FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E235140E-BABD-4D36-BDF3-31EB8D188689}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E235140E-BABD-4D36-BDF3-31EB8D188689}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E235140E-BABD-4D36-BDF3-31EB8D188689}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{E235140E-BABD-4D36-BDF3-31EB8D188689}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{D586C17D-3491-4D1D-ABC7-5594E1EAD28F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D586C17D-3491-4D1D-ABC7-5594E1EAD28F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D586C17D-3491-4D1D-ABC7-5594E1EAD28F}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{D586C17D-3491-4D1D-ABC7-5594E1EAD28F}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{441420FC-6E4C-4AE8-8FF3-05736A782741}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{441420FC-6E4C-4AE8-8FF3-05736A782741}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{441420FC-6E4C-4AE8-8FF3-05736A782741}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{441420FC-6E4C-4AE8-8FF3-05736A782741}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{E847691D-3346-49CB-956B-1B1117851A73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E847691D-3346-49CB-956B-1B1117851A73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E847691D-3346-49CB-956B-1B1117851A73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E847691D-3346-49CB-956B-1B1117851A73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17691DC3-DF72-4779-A7DA-E857E90B5FBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17691DC3-DF72-4779-A7DA-E857E90B5FBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17691DC3-DF72-4779-A7DA-E857E90B5FBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17691DC3-DF72-4779-A7DA-E857E90B5FBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FC546942-0480-4F83-B479-489317111E4F} = {E4BA2DD7-65BB-404A-907E-F6782792150C}
+		{B7A0D5FC-25D8-48EC-80BE-65B96A4ADD38} = {A3246BD4-9C58-4402-A916-C3436B19BB99}
+		{A9739E25-C884-41FA-96D8-8B22A7AEFA5B} = {9B793734-4DD2-43DE-9D5F-0636B229E609}
+		{F6581CB0-283C-4CA9-84B1-4A1976469824} = {BCC9D5DA-B2EE-4D7A-8402-72AD991CAAA8}
+		{459D839A-FECC-4CF9-8FA4-F72D208F2A09} = {05121D19-900C-4B80-AC82-E06599AE427A}
+		{36CC54D0-C362-4F8E-B2D0-D87ACF1153D9} = {05121D19-900C-4B80-AC82-E06599AE427A}
+		{6644B350-C05C-4807-93DE-FB94753B19A5} = {05121D19-900C-4B80-AC82-E06599AE427A}
+		{FE4B0B20-6971-45B8-8D0D-1AA81223E4A3} = {BCC9D5DA-B2EE-4D7A-8402-72AD991CAAA8}
+		{2893FEB3-F8F2-4E0B-B1F2-CD6DC8D3C83D} = {05121D19-900C-4B80-AC82-E06599AE427A}
+		{D94B983E-A2A4-4B9A-B6E4-24DE755813FA} = {BCC9D5DA-B2EE-4D7A-8402-72AD991CAAA8}
+		{E235140E-BABD-4D36-BDF3-31EB8D188689} = {B59E9753-94D7-4CA9-8A7C-1D3DC858CFA3}
+		{C4DBF0C8-A910-46DE-B448-2A40480463EB} = {05121D19-900C-4B80-AC82-E06599AE427A}
+		{D586C17D-3491-4D1D-ABC7-5594E1EAD28F} = {C4DBF0C8-A910-46DE-B448-2A40480463EB}
+		{441420FC-6E4C-4AE8-8FF3-05736A782741} = {81E0890D-A3E2-4B19-9964-5A573DE1DD96}
+		{E847691D-3346-49CB-956B-1B1117851A73} = {C4DBF0C8-A910-46DE-B448-2A40480463EB}
+		{17691DC3-DF72-4779-A7DA-E857E90B5FBD} = {BCC9D5DA-B2EE-4D7A-8402-72AD991CAAA8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4751F58A-C88E-4C28-B7F4-72B9671444F9}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 16
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://cin7sl.visualstudio.com/
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = Cin7.Eventz.Data\\Cin7.Eventz.Data.csproj
+		SccProjectTopLevelParentUniqueName1 = Cin7.Eventz.sln
+		SccProjectName1 = Cin7.Eventz.Data
+		SccLocalPath1 = Cin7.Eventz.Data
+		SccProjectUniqueName2 = Cin7.Eventz.Business\\Cin7.Eventz.Business.csproj
+		SccProjectTopLevelParentUniqueName2 = Cin7.Eventz.sln
+		SccProjectName2 = Cin7.Eventz.Business
+		SccLocalPath2 = Cin7.Eventz.Business
+		SccProjectUniqueName3 = Cin7.Eventz.Database\\Cin7.Eventz.Database.sqlproj
+		SccProjectTopLevelParentUniqueName3 = Cin7.Eventz.sln
+		SccProjectName3 = Cin7.Eventz.Database
+		SccLocalPath3 = Cin7.Eventz.Database
+		SccProjectUniqueName4 = Cin7.Eventz.Tests.Console\\Cin7.Eventz.Tests.Console.csproj
+		SccProjectTopLevelParentUniqueName4 = Cin7.Eventz.sln
+		SccProjectName4 = Cin7.Eventz.Tests.Console
+		SccLocalPath4 = Cin7.Eventz.Tests.Console
+		SccProjectUniqueName5 = Cin7.Data\\Cin7.Data.csproj
+		SccProjectTopLevelParentUniqueName5 = Cin7.Eventz.sln
+		SccProjectName5 = Cin7.Data
+		SccLocalPath5 = Cin7.Data
+		SccProjectUniqueName6 = Cin7.API\\Cin7.API.csproj
+		SccProjectTopLevelParentUniqueName6 = Cin7.Eventz.sln
+		SccProjectName6 = Cin7.API
+		SccLocalPath6 = Cin7.API
+		SccProjectUniqueName7 = Cin7.Core\\Cin7.Core.csproj
+		SccProjectTopLevelParentUniqueName7 = Cin7.Eventz.sln
+		SccProjectName7 = Cin7.Core
+		SccLocalPath7 = Cin7.Core
+		SccProjectUniqueName8 = Cin7.Tests.Data\\Cin7.Tests.Data.csproj
+		SccProjectTopLevelParentUniqueName8 = Cin7.Eventz.sln
+		SccProjectName8 = Cin7.Tests.Data
+		SccLocalPath8 = Cin7.Tests.Data
+		SccProjectUniqueName9 = Cin7.Http\\Cin7.HTTP.csproj
+		SccProjectTopLevelParentUniqueName9 = Cin7.Eventz.sln
+		SccProjectName9 = Cin7.Http
+		SccLocalPath9 = Cin7.Http
+		SccProjectUniqueName10 = Cin7.Tests.API\\Cin7.Tests.API.csproj
+		SccProjectTopLevelParentUniqueName10 = Cin7.Eventz.sln
+		SccProjectName10 = Cin7.Tests.API
+		SccLocalPath10 = Cin7.Tests.API
+		SccWebProject11 = true
+		SccProjectUniqueName11 = http://localhost:88/Cin7.Eventz.Web
+		SccProjectTopLevelParentUniqueName11 = Cin7.Eventz.sln
+		SccProjectName11 = Cin7.Eventz.Web
+		SccLocalPath11 = Cin7.Eventz.Web
+		SccProjectEnlistmentChoice11 = 2
+		SccWebProject12 = true
+		SccProjectUniqueName12 = http://localhost:88/Cin7.HTTP.Tests.API
+		SccProjectTopLevelParentUniqueName12 = Cin7.Eventz.sln
+		SccProjectName12 = Cin7.HTTP.Tests.API
+		SccLocalPath12 = Cin7.HTTP.Tests.API
+		SccProjectEnlistmentChoice12 = 2
+		SccWebProject13 = true
+		SccProjectUniqueName13 = http://localhost:88/Cin7.Eventz.Api
+		SccProjectTopLevelParentUniqueName13 = Cin7.Eventz.sln
+		SccProjectName13 = Cin7.Eventz.API
+		SccLocalPath13 = Cin7.Eventz.API
+		SccProjectEnlistmentChoice13 = 2
+		SccProjectUniqueName14 = Cin7.HTTP.Tests.Unit\\Cin7.HTTP.Tests.Unit.csproj
+		SccProjectTopLevelParentUniqueName14 = Cin7.Eventz.sln
+		SccProjectName14 = Cin7.HTTP.Tests.Unit
+		SccLocalPath14 = Cin7.HTTP.Tests.Unit
+		SccProjectUniqueName15 = Cin7.Eventz.Tests.API\\Cin7.Eventz.Tests.API.csproj
+		SccProjectTopLevelParentUniqueName15 = Cin7.Eventz.sln
+		SccProjectName15 = Cin7.Eventz.Tests.API
+		SccLocalPath15 = Cin7.Eventz.Tests.API
+	EndGlobalSection
+EndGlobal

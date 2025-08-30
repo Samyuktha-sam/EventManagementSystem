@@ -1,0 +1,6 @@
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Eventz.Data\bin\Debug\Cin7.Eventz.Data.dll
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Eventz.Data\bin\Debug\Cin7.Eventz.Data.pdb
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Eventz.Data\obj\Debug\Cin7.Eventz.Data.csproj.AssemblyReference.cache
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Eventz.Data\obj\Debug\Cin7.Eventz.Data.csproj.CoreCompileInputs.cache
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Eventz.Data\obj\Debug\Cin7.Eventz.Data.dll
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Eventz.Data\obj\Debug\Cin7.Eventz.Data.pdb

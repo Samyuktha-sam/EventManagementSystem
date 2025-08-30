@@ -1,0 +1,146 @@
+:root 
+{
+    --primary-color: #002147;
+    --secondary-color: #f5f5f5;
+    --button-color: #000;
+    --button-text-color: #fff;
+    --text-color: #fff;
+    --text-dark-color: #333;
+    --label-error-color: #ff0000;
+    --div-color: #000;
+    --section-color: #dcdcdc;
+}
+
+body 
+{
+    background-color: var(--secondary-color);
+    color: var(--text-dark-color);
+}
+
+#DivLoginHeadingSection 
+{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+}
+
+#DivFormLogin 
+{
+    background-color: var(--secondary-color);
+    color: var(--text-dark-color);
+}
+
+#DivLoginHeadingTitle 
+{
+    color: var(--text-color);
+}
+
+#WelcomeTitleLogin 
+{
+    color: var(--text-dark-color);
+}
+
+h4#DivHeadWelcomeSubTiltle
+{
+    color: var(--text-color);
+}
+
+button 
+{
+    background-color: var(--button-color);
+    color: var(--button-text-color);
+}
+
+button:hover 
+{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+#Label-Error 
+{
+    color: var(--label-error-color);
+}
+
+#DivEventPopup,
+#DivVendorPopup
+{
+    background-color: var(--div-color);
+}
+
+#header
+{
+    color: var(--secondary-color);
+    background-color:var(--text-color);
+}
+
+#logotext
+{
+    color: var(--primary-color);
+}
+#navbar li
+{
+    color: var(--primary-color);
+}
+
+#navbar a
+{
+    color: var(--primary-color);
+}
+#SectionUpCommingEvent
+{
+    color: var(--div-color);
+    background-color: var(--section-color);
+}
+#footer
+{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+#Table
+{
+    color: var(--primary-color);
+}
+
+.header-row
+{
+    background-color: var( --section-color);
+}
+
+#ChangePasswordHeading
+{
+    color: var(--primary-color);
+}
+
+#ChangePasswordContainer
+{
+    background-color: var( --text-color);
+}
+
+#UpcommingEventName
+{
+    color: var(--text-color);
+}
+
+#EventDescription
+{
+    color: var(--text-color) !important;
+}
+
+#HeadingCategory
+{
+    color: var(--primary-color);
+}
+
+.HeadingItem
+{
+    color: var(--primary-color);
+}
+.HeadingItemThree
+{
+    color: var(--primary-color);
+}
+#DivSectionRow
+{
+    background-color: var(--section-color);
+}

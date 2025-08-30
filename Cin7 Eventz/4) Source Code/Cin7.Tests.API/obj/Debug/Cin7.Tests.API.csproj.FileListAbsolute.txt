@@ -1,0 +1,2 @@
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Tests.API\obj\Debug\Cin7.Tests.API.csproj.AssemblyReference.cache
+D:\Engineering\Cin7SL\Cin7 Eventz\4) Source Code\Cin7.Tests.API\obj\Debug\Cin7.Tests.API.csproj.CoreCompileInputs.cache

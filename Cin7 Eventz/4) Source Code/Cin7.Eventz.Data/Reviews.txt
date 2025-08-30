@@ -1,0 +1,15 @@
+﻿/*
+ * ===================
+ * Code review
+ * PA on 2024-10-07
+ * ===================
+ * No regioning
+ * short meaningless variable names
+ * why Connection is public? It should be private.
+ * connection should be disposed properly
+ * unnecessary using statements
+ * unnessary {}
+ * Unnessary blank lines
+ * Task Score : 3/10 (Failed to understand the logic, code is not properly formatted, violation of coding standards and naming conventions, poor readability)
+ * 
+ */
